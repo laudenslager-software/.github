@@ -10,7 +10,7 @@ Proudly operating in the United States of America.
 
 ## What we build
 
-- **[softstore](https://shop.lauden.dev)** — a storefront for downloadable software and digital books
+- **[Softstore](https://shop.lauden.dev)** — a storefront for downloadable software and digital books [ Coming Soon ]
 - **[Quartermaster](https://github.com/laudendev/quartermaster)** — a self-hosted software licensing platform with Ed25519-signed, permanently versioned licenses and a split-key signing architecture
 
 ## Get in touch
